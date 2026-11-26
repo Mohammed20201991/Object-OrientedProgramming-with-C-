@@ -1,6 +1,8 @@
-/* Composition is an important Object-Oriented Programming (OOP) concept in C++. It describes a relationship where one class contains 
-an object of another class as a data member.
-A Car has an Engine. */
+/* 
+Composition is an important Object-Oriented Programming (OOP) concept in C++. 
+It describes a relationship where one class contains an object of another class as a data member.
+A Car has an Engine. 
+*/
 
 #include <iostream>
 #include <string>
