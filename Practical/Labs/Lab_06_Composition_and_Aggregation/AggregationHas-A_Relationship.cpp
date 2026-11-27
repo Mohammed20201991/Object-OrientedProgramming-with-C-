@@ -1,6 +1,6 @@
 /*
-Aggregation is a relationship between two classes where one class uses an object of another class, but both objects can exist independently.
-A Department has Teachers.
+Aggregation is a relationship between two classes where one class uses an object of another class, 
+but both objects can exist independently. A Department has Teachers.
 -
 */
 #include <iostream>
@@ -20,7 +20,6 @@ public:
         cout << "Teacher: " << name << endl;
     }
 };
-
 
 class Department {
 private:
