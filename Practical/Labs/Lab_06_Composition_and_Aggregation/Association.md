@@ -14,14 +14,14 @@ Neither object controls the lifetime of the other.
 
 Key Concepts
 
-Independent object lifetimes.
+- Independent object lifetimes.
 
-Interaction between classes.
+- Interaction between classes.
 
-No ownership relationship.
+- No ownership relationship.
 
-Reusability and loose coupling.
+- Reusability and loose coupling.
 
 Example Output
 
-Ahmed teaches Ali
+`Ahmed teaches Ali`

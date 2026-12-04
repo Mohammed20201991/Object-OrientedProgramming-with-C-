@@ -1,6 +1,6 @@
 /*
-In C++, one class can be composed of multiple classes, and the same class can be reused inside several other classes.
-Composition with multiple classes
+In C++, one class can be composed of multiple classes, and the same class can be reused inside several 
+other classes.Composition with multiple classes
 */
 
 #include <iostream>
@@ -72,7 +72,7 @@ int main() {
 
     Car car1("Toyota", 2024, "V6");
 
-    Motorcycle bike1("Honda", 2025, "150cc");
+    Motorcycle bike1("Honda", 2025, "150cc"); // cc stands for cubic centimeters
 
     car1.getCarInfo();
 

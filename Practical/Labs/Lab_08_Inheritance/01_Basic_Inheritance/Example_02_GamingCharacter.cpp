@@ -23,7 +23,7 @@ public:
 int main() {
     Wizard player;
 
-    player.name = "Ahmed";
+    player.name   = "Ahmed";
     player.health = 100;
 
     player.showStatus();

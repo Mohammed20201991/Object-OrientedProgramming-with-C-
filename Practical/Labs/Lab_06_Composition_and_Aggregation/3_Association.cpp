@@ -1,6 +1,6 @@
 /*
-ssociation means that two independent classes are connected or interact with each other, but neither class owns the other.
-teacher interacts with a student, but neither object owns the other.
+Association means that two independent classes are connected or interact with each other,
+but neither class owns the other.teacher interacts with a student, but neither object owns the other.
 */
 #include <iostream>
 #include <string>

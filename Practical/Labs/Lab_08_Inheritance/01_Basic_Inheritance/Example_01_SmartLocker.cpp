@@ -11,7 +11,6 @@ public:
         cout << "Locker is closed." << endl;
     }
 };
-
 class SmartLocker : public Locker {
 public:
     void enterPIN() {
