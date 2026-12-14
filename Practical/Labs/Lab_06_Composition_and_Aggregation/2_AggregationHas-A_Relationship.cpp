@@ -59,7 +59,7 @@ Aggregation vs. Composition
 ---------------------------------------------------------------------
 |Strong Has-A relationship   	  |   Weak Has-A relationship       |
 |Owns the contained object	      |   Uses an external object       |
-|Object lifetime is tied to owner |	 Object lifetime is independent |
+|Object lifetime is tied to owner |	  Object lifetime is independent|
 |Engine engine;	                  |   Teacher* teacher;             |
 ---------------------------------------------------------------------
 */

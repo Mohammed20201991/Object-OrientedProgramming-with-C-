@@ -1,7 +1,6 @@
 // operator is a reserved keyword used to define overloaded operators
 #include <iostream>
 using namespace std;
-
 class Complex {
 private:
     int real;
