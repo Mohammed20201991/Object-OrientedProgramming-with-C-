@@ -1,7 +1,6 @@
 
 #include <iostream>
 using namespace std;
-
 class Engine {
 public:
     Engine() {
@@ -12,11 +11,9 @@ public:
         cout << "Engine - " << endl;
     }
 };
-
 class Car {
 private:
     Engine e;
-
 public:
     Car() {
         cout << "Car + " << endl;
@@ -26,7 +23,6 @@ public:
         cout << "Car - " << endl;
     }
 };
-
 int main() {
 
     {

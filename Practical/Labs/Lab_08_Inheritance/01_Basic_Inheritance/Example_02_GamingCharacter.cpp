@@ -1,33 +1,41 @@
+
 #include <iostream>
 #include <string>
 using namespace std;
 
-class Character {
+class Vehicle {
 public:
-    string name;
-    int health;
+    string brand;
+    int speed;
 
     void showStatus() {
-        cout << "Name: " << name << endl;
-        cout << "Health: " << health << endl;
+        cout << "Brand: " << brand << endl;
+        cout << "Speed: " << speed << " km/h" << endl;
     }
 };
 
-class Wizard : public Character {
+// Car inherits from Vehicle
+class Car : public Vehicle {
 public:
-    void castSpell() {
-        cout << name << " casts a magic spell!" << endl;
+    void drive() {
+        cout << brand << " is driving!" << endl;
     }
 };
 
 int main() {
-    Wizard player;
+    Car myCar;
 
-    player.name   = "Ahmed";
-    player.health = 100;
+    myCar.brand = "Toyota";
+    myCar.speed = 120;
 
-    player.showStatus();
-    player.castSpell();
+    myCar.showStatus();
+    myCar.drive();
 
     return 0;
 }
+
+/*
+Brand: Toyota
+Speed: 120 km/h
+Toyota is driving!
+*/
