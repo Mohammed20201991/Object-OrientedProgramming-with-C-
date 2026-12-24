@@ -133,7 +133,7 @@ The following table lists the submitted OOP projects. Project links open the cor
     </tr>
     <tr>
       <td>25</td>
-      <td>Muthanna</td>
+      <td> .... </td>
       <td><a href="https://github.com/cit-ai-25043-code/Muthanna/blob/a255526a3c23417965165ef3362d5b1e3c2d0965/README.md">Open Project</a></td>
     </tr>
     <tr>
