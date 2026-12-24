@@ -273,12 +273,12 @@ The following table lists the submitted OOP projects. Project links open the cor
     </tr>
     <tr>
       <td>53</td>
-      <td>Cpp task</td>
+      <td> ... </td>
       <td><a href="https://drive.google.com/drive/folders/1K4WY95oN1q2HPQ-q81vqymn-73WWnNGR?usp=sharing">Open Project</a></td>
     </tr>
     <tr>
       <td>54</td>
-      <td>Cpp task2</td>
+      <td> ... </td>
       <td><a href="https://drive.google.com/drive/folders/16Q51hauPQ4wtNnG-nw48iJEooOa3GgTQ?usp=sharing">Open Project</a></td>
     </tr>
     <tr>
