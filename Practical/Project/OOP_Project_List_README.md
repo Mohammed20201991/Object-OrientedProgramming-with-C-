@@ -18,7 +18,7 @@ The following table lists the submitted OOP projects. Project links open the cor
     </tr>
     <tr>
       <td>2</td>
-      <td>Ahmed Satter</td>
+      <td> ....  </td>
       <td><a href="https://github.com/cit-ai-25003-create/Ahmed-Sattar">Open Project</a></td>
     </tr>
     <tr>
@@ -128,7 +128,7 @@ The following table lists the submitted OOP projects. Project links open the cor
     </tr>
     <tr>
       <td>24</td>
-      <td>Ahmed-Rz</td>
+      <td>.... </td>
       <td><a href="https://github.com/cit-ai-25078-cloud/Ahmed-Rz">Open Project</a></td>
     </tr>
     <tr>
